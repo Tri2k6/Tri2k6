@@ -1,14 +1,31 @@
-<h1><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-small-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/header-small-light.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-<img src="assets/header-light.svg" alt="Minh-Tri Le (Lê Minh Trí)">
-</picture></h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=E8938C&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
+    <img alt="Hi, I'm Minh-Tri" src="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=8B1A1A&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
+  </picture>
+</h1>
 
-Undergraduate researcher in the Honors Program in Information Technology,<br>
-University of Science, VNU-HCM.
+<p align="center"><strong>Undergraduate Researcher · Honors Program in IT @ FIT - HCMUS</strong></p>
 
-[Email](mailto:) &nbsp;·&nbsp; [LinkedIn](#) &nbsp;·&nbsp; [Facebook](#)
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Tri2k6&color=8b1a1a&style=for-the-badge&label=PROFILE+VIEWS" />
+</p>
+
+<h2 align="center">✨ About Me</h2>
+
+<p align="center">
+  👨‍💻 I’m <strong>Minh-Tri Le (Lê Minh Trí)</strong>, an undergraduate researcher in the Honors Program in Information Technology at <strong>University of Science, VNU-HCM</strong>. I enjoy bridging foundational computer science — from operating systems and computer networking to automated reasoning — with practical software engineering.
+</p>
+
+<p align="center">
+  ⚡ I keep up with the latest advances in AI, deep learning, and retrieval-augmented generation, and love building real-time, secure intelligent systems that solve everyday problems. Feel free to connect with me and explore my work! 🚀
+</p>
+
+<p align="center">
+  <a href="mailto:"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="#"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="#"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+</p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-expertise-dark.svg"><img src="assets/heading-expertise-light.svg" alt="Expertise"></picture></h2>
 
