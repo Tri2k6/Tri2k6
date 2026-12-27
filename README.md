@@ -1,14 +1,14 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=E8938C&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
-    <img alt="Hi, I'm Minh-Tri" src="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=8B1A1A&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=80C6FF&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
+    <img alt="Hi, I'm Minh-Tri" src="https://readme-typing-svg.demolab.com?font=Righteous&size=44&duration=1600&pause=6500&color=0969DA&center=true&vCenter=true&width=460&height=74&lines=Hi%2C+I%27m+Minh-Tri" />
   </picture>
 </h1>
 
 <p align="center"><strong>Undergraduate Researcher · Honors Program in IT @ FIT - HCMUS</strong></p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Tri2k6&color=8b1a1a&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Tri2k6&color=0d47a1&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
 <h2 align="center">✨ About Me</h2>
@@ -98,22 +98,22 @@ A LAN remote administration and monitoring suite built with a cross-platform C++
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e8938c&icon_color=e8938c&text_color=f0f6fc&ring_color=e8938c&cache_seconds=86400" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8b1a1a&icon_color=8b1a1a&text_color=1f2328&ring_color=8b1a1a&cache_seconds=86400" />
-  <img alt="GitHub stats" width="51%" src="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8b1a1a&icon_color=8b1a1a&text_color=1f2328&ring_color=8b1a1a&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=0d1117&title_color=80c6ff&icon_color=64b5f6&text_color=f0f6fc&ring_color=42a5f5&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&icon_color=0969da&text_color=1f2328&ring_color=0969da&cache_seconds=86400" />
+  <img alt="GitHub stats" width="51%" src="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&icon_color=0969da&text_color=1f2328&ring_color=0969da&cache_seconds=86400" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=0d1117&title_color=e8938c&text_color=f0f6fc&cache_seconds=86400" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=8b1a1a&text_color=1f2328&cache_seconds=86400" />
-  <img alt="Most used languages" width="43%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=8b1a1a&text_color=1f2328&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=0d1117&title_color=80c6ff&text_color=f0f6fc&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=1f2328&cache_seconds=86400" />
+  <img alt="Most used languages" width="43%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=1f2328&cache_seconds=86400" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=0d1117&stroke=30363d&ring=e8938c&fire=e8938c&currStreakLabel=e8938c&sideLabels=9198a1&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=9198a1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=8b1a1a&fire=8b1a1a&currStreakLabel=8b1a1a&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
-  <img alt="GitHub contribution streak" width="495" src="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=8b1a1a&fire=8b1a1a&currStreakLabel=8b1a1a&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=0d1117&stroke=1a3a5c&ring=42a5f5&fire=64b5f6&currStreakLabel=80c6ff&sideLabels=9198a1&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=9198a1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
+  <img alt="GitHub contribution streak" width="495" src="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
 </picture>
 
 <br />
