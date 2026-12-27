@@ -50,6 +50,20 @@ A LAN remote administration and monitoring suite built with a cross-platform C++
 <i>C++17, Boost.Beast, TypeScript, WebSocket, SQLite</i>
 </p>
 
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-tech-stack-dark.svg"><img src="assets/heading-tech-stack-light.svg" alt="Tech Stack"></picture></h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,c,cpp,ts,js,html,css,latex&theme=dark" />
+    <img alt="Python, C, C++, TypeScript, JavaScript, HTML, CSS, LaTeX" src="https://skillicons.dev/icons?i=python,c,cpp,ts,js,html,css,latex&theme=light" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,nodejs,sqlite,cmake,linux,git,github,vscode&theme=dark" />
+    <img alt="PyTorch, Node.js, SQLite, CMake, Linux, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=pytorch,nodejs,sqlite,cmake,linux,git,github,vscode&theme=light" />
+  </picture>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-honors-awards-dark.svg"><img src="assets/heading-honors-awards-light.svg" alt="Honors &amp; Awards"></picture></h2>
 
 <p>
@@ -61,3 +75,36 @@ A LAN remote administration and monitoring suite built with a cross-platform C++
 <p>
 <i>To be updated.</i>
 </p>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-github-activity-dark.svg"><img src="assets/heading-github-activity-light.svg" alt="GitHub Activity"></picture></h2>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e8938c&icon_color=e8938c&text_color=f0f6fc&ring_color=e8938c&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8b1a1a&icon_color=8b1a1a&text_color=1f2328&ring_color=8b1a1a&cache_seconds=86400" />
+  <img alt="GitHub stats" width="51%" src="https://github-readme-stats-fast.vercel.app/api?username=Tri2k6&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8b1a1a&icon_color=8b1a1a&text_color=1f2328&ring_color=8b1a1a&cache_seconds=86400" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=0d1117&title_color=e8938c&text_color=f0f6fc&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=8b1a1a&text_color=1f2328&cache_seconds=86400" />
+  <img alt="Most used languages" width="43%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tri2k6&layout=compact&hide_border=true&bg_color=ffffff&title_color=8b1a1a&text_color=1f2328&cache_seconds=86400" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=0d1117&stroke=30363d&ring=e8938c&fire=e8938c&currStreakLabel=e8938c&sideLabels=9198a1&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=9198a1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=8b1a1a&fire=8b1a1a&currStreakLabel=8b1a1a&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
+  <img alt="GitHub contribution streak" width="495" src="https://streak-stats.demolab.com/?user=Tri2k6&hide_border=true&background=ffffff&stroke=d0d7de&ring=8b1a1a&fire=8b1a1a&currStreakLabel=8b1a1a&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=59636e" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tri2k6/Tri2k6/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tri2k6/Tri2k6/output/github-snake.svg" />
+  <img alt="Animated contribution snake" width="100%" src="https://raw.githubusercontent.com/Tri2k6/Tri2k6/output/github-snake.svg" />
+</picture>
+
+</div>
